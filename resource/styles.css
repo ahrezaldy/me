@@ -116,9 +116,9 @@ button, input, select, textarea { font: inherit; }
 .nav-list a:hover { color: hsl(var(--foreground)); }
 @media (max-width: 1023px) {
   .nav-list {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.375rem 0.75rem;
+    justify-content: safe center;
+    white-space: nowrap;
+    gap: 0.75rem;
     padding: 0.5rem 0;
     font-size: 0.8125rem;
   }
